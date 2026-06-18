@@ -1,21 +1,21 @@
 28000|Colima Centro|Colima|Colima
-28010|Lomas de Circunvalaci�n|Colima|Colima
+28010|Lomas de Circunvalación|Colima|Colima
 28010|Militar Lomas|Colima|Colima
 28014|Jardines de las Lomas|Colima|Colima
 28016|Lomas Vistahermosa|Colima|Colima
 28017|Bugambilias|Colima|Colima
-28017|Colinas de Santa B�rbara|Colima|Colima
+28017|Colinas de Santa Bárbara|Colima|Colima
 28017|Jardines Vista Hermosa|Colima|Colima
 28017|Las Palmas|Colima|Colima
 28017|Lomas Verdes|Colima|Colima
 28017|Parque Royal|Colima|Colima
-28017|Residencial Santa B�rbara|Colima|Colima
+28017|Residencial Santa Bárbara|Colima|Colima
 28017|Lomas del Valle|Colima|Colima
 28017|Residencial Valle Verde|Colima|Colima
-28017|Rinc�n del Colibr�|Colima|Colima
+28017|Rincón del Colibrí|Colima|Colima
 28017|Bosque de la Cantera|Colima|Colima
 28017|Albaterra Residencial|Colima|Colima
-28017|El Volant�n|Colima|Colima
+28017|El Volantón|Colima|Colima
 28017|Residencial La Primavera|Colima|Colima
 28017|Residencial Romanza|Colima|Colima
 28017|El Roble Residencial|Colima|Colima
@@ -28,7 +28,7 @@
 28017|Residencial Esmeralda Norte|Colima|Colima
 28017|Residencial Los Olivos|Colima|Colima
 28017|Jardines de La Hacienda|Colima|Colima
-28017|Residencial Real Santa B�rbara|Colima|Colima
+28017|Residencial Real Santa Bárbara|Colima|Colima
 28017|Residencial Victoria|Colima|Colima
 28017|Paseo de la Hacienda|Colima|Colima
 28017|Colinas de Santa Fe|Colima|Colima
@@ -40,15 +40,15 @@
 28018|Real Vista Hermosa|Colima|Colima
 28018|Girasoles|Colima|Colima
 28018|Valle Dorado|Colima|Colima
-28018|Puerta Para�so|Colima|Colima
+28018|Puerta Paraíso|Colima|Colima
 28018|La Cantera|Colima|Colima
-28018|Las P�rgolas|Colima|Colima
-28018|Residencial Santa Mar�a|Colima|Colima
+28018|Las Pírgolas|Colima|Colima
+28018|Residencial Santa María|Colima|Colima
 28019|El Porvenir|Colima|Colima
 28019|Puerta del Camino Real|Colima|Colima
-28020|La Armon�a|Colima|Colima
+28020|La Armonía|Colima|Colima
 28020|Jardines de Guadalupe|Colima|Colima
-28025|Ni�os H�roes|Colima|Colima
+28025|Niños Héroes|Colima|Colima
 28025|Villa los Prados|Colima|Colima
 28030|Guadalajarita|Colima|Colima
 28030|Jardines de La Corregidora|Colima|Colima
@@ -59,44 +59,32 @@
 28037|Hidalgo|Colima|Colima
 28040|Camino Real|Colima|Colima
 28040|INFONAVIT La Estancia|Colima|Colima
-28040|Las V�boras|Colima|Colima
-28040|Bur�cratas|Colima|Colima
+28040|Las Víboras|Colima|Colima
+28040|Burócratas|Colima|Colima
 28043|INFONAVIT Camino Real|Colima|Colima
 28044|FOVISSSTE|Colima|Colima
-28045|Villa San Sebasti�n|Colima|Colima
+28045|Villa San Sebastián|Colima|Colima
 28046|Oriental|Colima|Colima
 28047|Lomas de Santa Elena|Colima|Colima
 28047|Villa de los Pinos|Colima|Colima
-28047|Andares del Jazm�n|Colima|Colima
 28047|Camino Real|Colima|Colima
 28047|Francisco I Madero|Colima|Colima
 28047|Jardines de La Estancia|Colima|Colima
-28047|Josefa Ortiz de Dom�nguez|Colima|Colima
 28047|La Virgencita|Colima|Colima
-28047|L�zaro C�rdenas|Colima|Colima
 28047|Luis Donaldo Colosio|Colima|Colima
-28047|Revoluci�n|Colima|Colima
-28047|San Jos� Norte|Colima|Colima
-28047|Rivera del Jazm�n|Colima|Colima
 28047|Real la Floresta|Colima|Colima
 28047|IKAL|Colima|Colima
 28047|Punto Rioja|Colima|Colima
 28047|Santa Elena|Colima|Colima
-28047|Las Am�ricas|Colima|Colima
 28047|Unidad Antorchista|Colima|Colima
 28047|El Mirador de Colima|Colima|Colima
 28047|Diamantes|Colima|Colima
 28047|Margaritas|Colima|Colima
-28048|Cuauht�moc|Colima|Colima
 28048|El Pedregal|Colima|Colima
 28048|Insurgentes|Colima|Colima
 28048|La Estancia|Colima|Colima
 28048|La Guadalupe|Colima|Colima
-28048|Los �ngeles|Colima|Colima
 28048|Moctezuma|Colima|Colima
-28048|Nuevo Para�so|Colima|Colima
-28048|Para�so|Colima|Colima
-28048|San Jos� Sur|Colima|Colima
 28048|San Rafael|Colima|Colima
 28048|Santa Amalia|Colima|Colima
 28048|Vicente Guerrero|Colima|Colima
@@ -105,16 +93,14 @@
 28048|Jardines del Sol|Colima|Colima
 28048|Nuevo Milenio|Colima|Colima
 28048|Mirador de La Cumbre|Colima|Colima
-28048|Gustavo V�zquez Montes|Colima|Colima
 28048|Los Jazmines|Colima|Colima
 28048|Mirador de La Cumbre II|Colima|Colima
 28048|Mirador de La Cumbre III|Colima|Colima
 28048|Ignacio Zaragoza|Colima|Colima
-28050|F�tima|Colima|Colima
 28050|Placetas Estadio|Colima|Colima
 28050|Villas del Bosque|Colima|Colima
 28050|Villas Primaveras|Colima|Colima
-28050|Rinc�n del Bosque|Colima|Colima
+28050|Rincón del Bosque|Colima|Colima
 28050|Privada San Francisco|Colima|Colima
 28060|El Moralete|Colima|Colima
 28060|Residencial San Pablo|Colima|Colima
@@ -130,14 +116,14 @@
 28070|Popular|Colima|Colima
 28070|Patios de Ferrocarril|Colima|Colima
 28075|Parque Industrial|Colima|Colima
-28075|Hacienda El Balc�n|Colima|Colima
+28075|Hacienda El Balón|Colima|Colima
 28077|Rinconada del Pereyra|Colima|Colima
 28077|Arboledas|Colima|Colima
-28077|Jos� Pimentel Llerenas|Colima|Colima
-28078|Benito Ju�rez|Colima|Colima
+28077|José Pimentel Llerenas|Colima|Colima
+28078|Benito Juárez|Colima|Colima
 28078|INDECO Albarrada|Colima|Colima
 28078|Jardines de las Fuentes|Colima|Colima
-28078|El Torre�n|Colima|Colima
+28078|El Torreón|Colima|Colima
 28078|Residencial Prados del Sur|Colima|Colima
 28078|El Yaqui|Colima|Colima
 28078|Las Fuentes|Colima|Colima
@@ -155,78 +141,78 @@
 28085|Juana de Asbaje|Colima|Colima
 28085|Hacienda el Alpuyeque|Colima|
 28085|Los Sauces|Colima|Colima
-28089|Leonardo B Guti�rrez|Colima|Colima
-28089|Quinta El T�voli|Colima|Colima
+28089|Leonardo B Gutiérrez|Colima|Colima
+28089|Quinta El Távoli|Colima|Colima
 28089|Bosques del Sur|Colima|Colima
 28090|El Tecolote|Colima|Colima
-28090|Francisco Zaragoza V�zquez|Colima|Colima
-28090|San Germ�n|Colima|Colima
+28090|Francisco Zaragoza Vázquez|Colima|Colima
+28090|San Germán|Colima|Colima
 28090|La Esperanza|Colima|Colima
 28090|Las Bugambilias|Colima|Colima
-28100|Tecom�n Centro|Tecom�n|Tecom�n
-28110|Tepeyac|Tecom�n|Tecom�n
-28110|Manuel �lvarez|Tecom�n|Tecom�n
-28110|Miguel Hidalgo|Tecom�n|Tecom�n
-28110|Josefa Ortiz de Dom�nguez|Tecom�n|Tecom�n
-28113|Elba Cecilia Vega|Tecom�n|Tecom�n
-28114|Amalia Sol�rzano|Tecom�n|Tecom�n
-28120|Valle las Palmas|Tecom�n|Tecom�n
-28120|Cofrad�a de Ju�rez|Tecom�n|Tecom�n
-28120|Valle Querido|Tecom�n|Tecom�n
-28120|Noriega Pizano|Tecom�n|Tecom�n
-28123|Real del Valle|Tecom�n|Tecom�n
-28123|Real del Bosque|Tecom�n|Tecom�n
-28130|F�tima|Tecom�n|Tecom�n
-28130|Francisco Villa|Tecom�n|Tecom�n
-28130|La Uni�n|Tecom�n|Tecom�n
-28130|Vicente Guerrero|Tecom�n|Tecom�n
-28133|Hacienda la Loma|Tecom�n|Tecom�n
-28133|Loma Bonita|Tecom�n|Tecom�n
-28134|San Ignacio|Tecom�n|Tecom�n
-28134|El Limonero|Tecom�n|Tecom�n
-28134|L�zaro C�rdenas|Tecom�n|Tecom�n
-28134|L�zaro C�rdenas II|Tecom�n|Tecom�n
-28134|Santa Elena|Tecom�n|Tecom�n
-28134|Sor Juana In�s de La Cruz|Tecom�n|Tecom�n
-28134|Griselda �lvarez|Tecom�n|Tecom�n
-28134|�lvaro Obreg�n|Tecom�n|Tecom�n
-28134|Reyes Heroles|Tecom�n|Tecom�n
-28134|Luis Donaldo Colosio|Tecom�n|Tecom�n
-28134|Ni�os H�roes|Tecom�n|Tecom�n
-28134|Las Flores|Tecom�n|Tecom�n
-28134|Palma Real|Tecom�n|Tecom�n
-28140|Jardines del Chamizal|Tecom�n|Tecom�n
-28140|El Chamizal|Tecom�n|Tecom�n
-28140|La Floresta|Tecom�n|Tecom�n
-28140|San Isidro|Tecom�n|Tecom�n
-28140|Villa Florida|Tecom�n|Tecom�n
-28140|INFONAVIT Las Huertas|Tecom�n|Tecom�n
-28140|Jardines de Tecom�n|Tecom�n|Tecom�n
-28143|La Cuarta|Tecom�n|Tecom�n
-28150|Benito Ju�rez|Tecom�n|Tecom�n
-28150|La Palmita|Tecom�n|Tecom�n
-28159|INFONAVIT Las Palmas|Tecom�n|Tecom�n
-28160|Pablo Silva Garc�a|Tecom�n|Tecom�n
-28160|Ponciano Arriaga|Tecom�n|Tecom�n
-28160|Estatuto Jur�dico|Tecom�n|Tecom�n
-28160|Sedena Militar|Tecom�n|Tecom�n
-28170|Parque Las Flores (Elias Zamora Verduzco)|Tecom�n|Tecom�n
-28170|Indeco|Tecom�n|Tecom�n
-28170|Libertad|Tecom�n|Tecom�n
-28180|Bugambilias|Tecom�n|Tecom�n
-28180|La Floresta II|Tecom�n|Tecom�n
-28180|Las Palmas|Tecom�n|Tecom�n
-28180|Primaveras del Real|Tecom�n|Tecom�n
-28180|Villa del Centenario|Tecom�n|Tecom�n
-28180|Villas del Rey|Tecom�n|Tecom�n
-28180|San Miguel|Tecom�n|Tecom�n
-28184|San Carlos|Tecom�n|Tecom�n
-28189|88 Batall�n de Infanter�a|Tecom�n|Tecom�n
-28190|Gustavo D�az Ordaz|Tecom�n|Tecom�n
-28190|San Jos�|Tecom�n|Tecom�n
-28190|Tuxpan|Tecom�n|Tecom�n
-28190|Llanos de San Jos�|Tecom�n|Tecom�n
-28190|Villas del Sol|Tecom�n|Tecom�n
+28100|Tecomán Centro|Tecomán|Tecomán
+28110|Tepeyac|Tecomán|Tecomán
+28110|Manuel Álvarez|Tecomán|Tecomán
+28110|Miguel Hidalgo|Tecomán|Tecomán
+28110|Josefa Ortiz de Dom�nguez|Tecomán|Tecomán
+28113|Elba Cecilia Vega|Tecomán|Tecomán
+28114|Amalia Sol�rzano|Tecomán|Tecomán
+28120|Valle las Palmas|Tecomán|Tecomán
+28120|Cofrad�a de Ju�rez|Tecomán|Tecomán
+28120|Valle Querido|Tecomán|Tecomán
+28120|Noriega Pizano|Tecomán|Tecomán
+28123|Real del Valle|Tecomán|Tecomán
+28123|Real del Bosque|Tecomán|Tecomán
+28130|F�tima|Tecomán|Tecomán
+28130|Francisco Villa|Tecomán|Tecomán
+28130|La Uni�n|Tecomán|Tecomán
+28130|Vicente Guerrero|Tecomán|Tecomán
+28133|Hacienda la Loma|Tecomán|Tecomán
+28133|Loma Bonita|Tecomán|Tecomán
+28134|San Ignacio|Tecomán|Tecomán
+28134|El Limonero|Tecomán|Tecomán
+28134|L�zaro C�rdenas|Tecomán|Tecomán
+28134|L�zaro C�rdenas II|Tecomán|Tecomán
+28134|Santa Elena|Tecomán|Tecomán
+28134|Sor Juana In�s de La Cruz|Tecomán|Tecomán
+28134|Griselda Álvarez|Tecomán|Tecomán
+28134|�lvaro Obreg�n|Tecomán|Tecomán
+28134|Reyes Heroles|Tecomán|Tecomán
+28134|Luis Donaldo Colosio|Tecomán|Tecomán
+28134|Ni�os H�roes|Tecomán|Tecomán
+28134|Las Flores|Tecomán|Tecomán
+28134|Palma Real|Tecomán|Tecomán
+28140|Jardines del Chamizal|Tecomán|Tecomán
+28140|El Chamizal|Tecomán|Tecomán
+28140|La Floresta|Tecomán|Tecomán
+28140|San Isidro|Tecomán|Tecomán
+28140|Villa Florida|Tecomán|Tecomán
+28140|INFONAVIT Las Huertas|Tecomán|Tecomán
+28140|Jardines de Tecomán|Tecomán|Tecomán
+28143|La Cuarta|Tecomán|Tecomán
+28150|Benito Ju�rez|Tecomán|Tecomán
+28150|La Palmita|Tecomán|Tecomán
+28159|INFONAVIT Las Palmas|Tecomán|Tecomán
+28160|Pablo Silva Garc�a|Tecomán|Tecomán
+28160|Ponciano Arriaga|Tecomán|Tecomán
+28160|Estatuto Jur�dico|Tecomán|Tecomán
+28160|Sedena Militar|Tecomán|Tecomán
+28170|Parque Las Flores (Elias Zamora Verduzco)|Tecomán|Tecomán
+28170|Indeco|Tecomán|Tecomán
+28170|Libertad|Tecomán|Tecomán
+28180|Bugambilias|Tecomán|Tecomán
+28180|La Floresta II|Tecomán|Tecomán
+28180|Las Palmas|Tecomán|Tecomán
+28180|Primaveras del Real|Tecomán|Tecomán
+28180|Villa del Centenario|Tecomán|Tecomán
+28180|Villas del Rey|Tecomán|Tecomán
+28180|San Miguel|Tecomán|Tecomán
+28184|San Carlos|Tecomán|Tecomán
+28189|88 Batall�n de Infanter�a|Tecomán|Tecomán
+28190|Gustavo D�az Ordaz|Tecomán|Tecomán
+28190|San Jos�|Tecomán|Tecomán
+28190|Tuxpan|Tecomán|Tecomán
+28190|Llanos de San Jos�|Tecomán|Tecomán
+28190|Villas del Sol|Tecomán|Tecomán
 28200|San Jos� (Sector 3)|Manzanillo|Manzanillo
 28200|La Providencia (Sector 3)|Manzanillo|Manzanillo
 28200|El Vigia (Sector 1)|Manzanillo|Manzanillo
@@ -373,7 +359,7 @@
 28414|La Sidra|Coquimatl�n|
 28414|El Algodonal|Coquimatl�n|
 28420|La Esperanza|Coquimatl�n|
-28424|El Alcom�n (Luis Echeverr�a �lvarez)|Coquimatl�n|
+28424|El Alcom�n (Luis Echeverr�a Álvarez)|Coquimatl�n|
 28424|Jala|Coquimatl�n|
 28450|Ex-Hacienda de Nogueras Residencial|Comala|
 28450|Real de Comala|Comala|
@@ -420,7 +406,7 @@
 28504|La Escaramuza|Cuauht�moc|
 28504|Ricardo Flores Mag�n|Cuauht�moc|
 28504|La Mojonera|Cuauht�moc|
-28504|Griselda �lvarez Ponce de Le�n|Cuauht�moc|
+28504|Griselda Álvarez Ponce de Le�n|Cuauht�moc|
 28504|La Presa|Cuauht�moc|
 28504|Los Monos|Cuauht�moc|
 28504|San Rafael|Cuauht�moc|
@@ -562,7 +548,7 @@
 28800|20 de Noviembre|Manzanillo|
 28800|La Calma|Manzanillo|
 28800|La Playita|Manzanillo|
-28807|Licenciado Luis Echeverr�a �lvarez|Manzanillo|
+28807|Licenciado Luis Echeverr�a Álvarez|Manzanillo|
 28808|Villa Florida|Manzanillo|
 28808|Aquarium|Manzanillo|
 28809|Campos|Manzanillo|
@@ -718,205 +704,205 @@
 28880|Nuevo Cuyutl�n|Manzanillo|
 28885|El Salto|Manzanillo|
 28886|Agua Blanca|Manzanillo|
-28900|Tecolapa|Tecom�n|
-28900|Progreso|Tecom�n|
-28900|El Bordo|Tecom�n|
-28900|El Rocio|Tecom�n|
-28900|Mart�n del Campo|Tecom�n|
-28900|Lindavista|Tecom�n|
-28900|Arturo Noriega Pizano|Tecom�n|
-28900|San Antonio|Tecom�n|
-28900|Cerro de Ortega|Tecom�n|
-28900|Hermanos Lea�os|Tecom�n|
-28910|Madrid Centro|Tecom�n|
-28910|Articulo 27 Constitucional|Tecom�n|
-28910|Conacar PRI|Tecom�n|
-28910|La Pedregal|Tecom�n|
-28915|El Rosario|Tecom�n|
-28920|Tecolapa|Tecom�n|
-28923|La Salada|Tecom�n|
-28929|Cofrad�a de Hidalgo (Laguna de Alcuzahue)|Tecom�n|
-28930|Caleras|Tecom�n|
-28930|Puerta de Caleras|Tecom�n|
-28934|La Estaci�n|Tecom�n|
-28934|Leonardo Jaramillo|Tecom�n|
-28934|Ruiz Cortines|Tecom�n|
-28934|San Mart�n de Porres|Tecom�n|
-28934|El Olivo|Tecom�n|
-28934|Bayardo|Tecom�n|
-28934|Luis Rodr�guez Alcal� [La B�scula]|Tecom�n|
-28934|Antonio Salazar Salazar|Tecom�n|
-28934|Mar�a Esther Zuno de Echeverr�a|Tecom�n|
-28935|Cofrad�a de Morelos|Tecom�n|
-28936|San Francisco|Tecom�n|
-28936|Ladislao Moreno|Tecom�n|
-28937|Boca de Pascuales|Tecom�n|
-28937|El Real|Tecom�n|
-28938|Tecuanillo|Tecom�n|
-28940|Callejones|Tecom�n|
-28944|El Saucito|Tecom�n|
-28944|La Primavera|Tecom�n|
-28945|Chanchopa|Tecom�n|
-28947|San Miguel del Ojo de Agua|Tecom�n|
-28950|Juluapan|Villa de �lvarez|
-28950|Los Picachos|Villa de �lvarez|
-28955|Agua Dulce|Villa de �lvarez|
-28958|El Mixcuate|Villa de �lvarez|
-28959|Pueblo Nuevo|Villa de �lvarez|
-28960|El Carrizal|Villa de �lvarez|
-28963|Pastores|Villa de �lvarez|
-28964|Residencial Campestre Buenos Aires|Villa de �lvarez|
-28965|Las Joyitas|Villa de �lvarez|
-28965|El Chivato (Providencia)|Villa de �lvarez|
-28965|La Montrica|Villa de �lvarez|
-28968|El Nuevo Naranjal|Villa de �lvarez|
-28968|El Naranjal|Villa de �lvarez|
-28970|Villa de �lvarez Centro|Villa de �lvarez|Ciudad de Villa de �lvarez
-28970|Villas del Sol|Villa de �lvarez|Ciudad de Villa de �lvarez
-28973|Floresta|Villa de �lvarez|Ciudad de Villa de �lvarez
-28973|Manuel M. Di�guez|Villa de �lvarez|Ciudad de Villa de �lvarez
-28973|Real los Arcos|Villa de �lvarez|Ciudad de Villa de �lvarez
-28973|Santa Teresa|Villa de �lvarez|Ciudad de Villa de �lvarez
-28973|Villas del R�o|Villa de �lvarez|Ciudad de Villa de �lvarez
-28973|Villas Adriana|Villa de �lvarez|Ciudad de Villa de �lvarez
-28973|Villas de Mayo|Villa de �lvarez|Ciudad de Villa de �lvarez
-28973|Santa Cristina|Villa de �lvarez|Ciudad de Villa de �lvarez
-28973|Privada Villa San Agust�n|Villa de �lvarez|Ciudad de Villa de �lvarez
-28973|Rancho Santo|Villa de �lvarez|Ciudad de Villa de �lvarez
-28974|Las Palomas Residencial|Villa de �lvarez|Ciudad de Villa de �lvarez
-28974|San Isidro|Villa de �lvarez|Ciudad de Villa de �lvarez
-28974|Villas Coliman|Villa de �lvarez|Ciudad de Villa de �lvarez
-28975|L�pez Mateos|Villa de �lvarez|Ciudad de Villa de �lvarez
-28975|Santa Martha|Villa de �lvarez|Ciudad de Villa de �lvarez
-28975|Morelos|Villa de �lvarez|Ciudad de Villa de �lvarez
-28975|Villa Carlo|Villa de �lvarez|Ciudad de Villa de �lvarez
-28975|La Frontera|Villa de �lvarez|Ciudad de Villa de �lvarez
-28975|La Cajita del Agua|Villa de �lvarez|Ciudad de Villa de �lvarez
-28975|Privada Villas del Palmar|Villa de �lvarez|Ciudad de Villa de �lvarez
-28976|Liberaci�n|Villa de �lvarez|Ciudad de Villa de �lvarez
-28976|Villas del Centro|Villa de �lvarez|Ciudad de Villa de �lvarez
-28976|Francisco Hern�ndez|Villa de �lvarez|Ciudad de Villa de �lvarez
-28976|Rosario Ibarra de Piedra|Villa de �lvarez|Ciudad de Villa de �lvarez
-28977|Las Parotas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Residencial Bosque Real|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Real de Can�|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Colinas del Real|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Arboledas del Carmen|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Azaleas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Colinas del Carmen|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|FOVISSSTE|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Golondrinas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Jardines de Bugambilias|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Primaveras|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Rinconada de La Hacienda|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Senderos del Carmen|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Real Hacienda|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Real Santa Fe|Villa de �lvarez|Ciudad de Villa de �lvarez
-28978|Hacienda del Carmen|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Colinas de las Lagunas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Alfredo V. Bonfil|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Las �guilas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Lindavista|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Lomas de las Flores|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Loma Hermosa|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Lomas de La Higuera|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Los Almendros|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Solidaridad|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Villa Izcalli Caxitl�n|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Villas de Bugambilias|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Real Bugambilias|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Carlos de La Madrid|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Lomas Altas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Villas del Ca�averal|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|El �ngel|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Cruz de Comala|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Lomas de La Villa|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Vista Bugambilias|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Bugambilias|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Las Colinas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Las Lagunas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Lomas de La Herradura|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Residencial Colinas del Rey|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Salom�n Preciado|Villa de �lvarez|Ciudad de Villa de �lvarez
-28979|Colinas del Sol|Villa de �lvarez|Ciudad de Villa de �lvarez
-28980|La Gloria|Villa de �lvarez|Ciudad de Villa de �lvarez
-28982|Villas San Jos� Segunda Secci�n|Villa de �lvarez|Ciudad de Villa de �lvarez
-28982|Villas de Alameda|Villa de �lvarez|Ciudad de Villa de �lvarez
-28982|La Joya|Villa de �lvarez|Ciudad de Villa de �lvarez
-28982|El Cortijo|Villa de �lvarez|Ciudad de Villa de �lvarez
-28982|Santa Fe|Villa de �lvarez|Ciudad de Villa de �lvarez
-28982|Los Olivos|Villa de �lvarez|Ciudad de Villa de �lvarez
-28982|Jacarandas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28982|Hacienda El Nogal|Villa de �lvarez|Ciudad de Villa de �lvarez
-28982|Hacienda del Cortijo|Villa de �lvarez|Ciudad de Villa de �lvarez
-28982|Las Rosas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Valle del Sol|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Puerta Higueras|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Las Presas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Rinconada del Centenario|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Jardines del Centenario|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Alfonso Rol�n Michel|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Tabachines|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Senderos de Rancho Blanco|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Villa Flores|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Villas Rancho Blanco|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|El Haya|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Puerta de Rol�n|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Residencial Tulipanes|Villa de �lvarez|Ciudad de Villa de �lvarez
-28983|Villa Flores II|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Patria Residencial|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Palo Alto|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Villafuentes|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Punta Diamante Residencial|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Residencial Los Robles|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Vista Volcanes|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|La Fortuna|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Real del Seis|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|La Esperanza|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Real del Siete|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Benito Ju�rez|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Azteca|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|El Centenario|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Juan Jos� R�os|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Loma Bonita|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Lomas del Centenario|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Manuel �lvarez|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Ram�n Serrano|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Real Centenario|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Villas de San Jos�|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Jardines de La Villa|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Puerta de Hierro|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Los Tri�ngulos|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Puerta del Centenario|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Centenario II|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|La Reserva|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Buenavista|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Verde Valle|Villa de �lvarez|Ciudad de Villa de �lvarez
-28984|Higueras del Espinal|Villa de �lvarez|Ciudad de Villa de �lvarez
-28985|Del Valle|Villa de �lvarez|Ciudad de Villa de �lvarez
-28985|Villa de Oro|Villa de �lvarez|Ciudad de Villa de �lvarez
-28985|San Miguel|Villa de �lvarez|Ciudad de Villa de �lvarez
-28986|Residencial Santa Sof�a|Villa de �lvarez|Ciudad de Villa de �lvarez
-28986|Emiliano Zapata|Villa de �lvarez|Ciudad de Villa de �lvarez
-28986|Villas Diamante|Villa de �lvarez|Ciudad de Villa de �lvarez
-28987|Alta Villa|Villa de �lvarez|Ciudad de Villa de �lvarez
-28987|La Haciendita|Villa de �lvarez|Ciudad de Villa de �lvarez
-28987|San Carlos|Villa de �lvarez|Ciudad de Villa de �lvarez
-28987|Villas Providencia|Villa de �lvarez|Ciudad de Villa de �lvarez
-28988|Real de San Jorge|Villa de �lvarez|Ciudad de Villa de �lvarez
-28988|Campestre|Villa de �lvarez|Ciudad de Villa de �lvarez
-28988|El Llano|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Montellano|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Ciudad Natura|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Montellano II|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Acueducto Residencial|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Micro Parque Industrial|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Bur�cratas del Estado|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Las Tunas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Leandro Valle|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Prados de La Villa|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Villa de Alba|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Jardines del Llano|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Campestre Bugambilias|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|Real de Minas|Villa de �lvarez|Ciudad de Villa de �lvarez
-28989|La Comarca|Villa de �lvarez|Ciudad de Villa de �lvarez
+28900|Tecolapa|Tecomán|
+28900|Progreso|Tecomán|
+28900|El Bordo|Tecomán|
+28900|El Rocio|Tecomán|
+28900|Mart�n del Campo|Tecomán|
+28900|Lindavista|Tecomán|
+28900|Arturo Noriega Pizano|Tecomán|
+28900|San Antonio|Tecomán|
+28900|Cerro de Ortega|Tecomán|
+28900|Hermanos Lea�os|Tecomán|
+28910|Madrid Centro|Tecomán|
+28910|Articulo 27 Constitucional|Tecomán|
+28910|Conacar PRI|Tecomán|
+28910|La Pedregal|Tecomán|
+28915|El Rosario|Tecomán|
+28920|Tecolapa|Tecomán|
+28923|La Salada|Tecomán|
+28929|Cofrad�a de Hidalgo (Laguna de Alcuzahue)|Tecomán|
+28930|Caleras|Tecomán|
+28930|Puerta de Caleras|Tecomán|
+28934|La Estaci�n|Tecomán|
+28934|Leonardo Jaramillo|Tecomán|
+28934|Ruiz Cortines|Tecomán|
+28934|San Mart�n de Porres|Tecomán|
+28934|El Olivo|Tecomán|
+28934|Bayardo|Tecomán|
+28934|Luis Rodr�guez Alcal� [La B�scula]|Tecomán|
+28934|Antonio Salazar Salazar|Tecomán|
+28934|Mar�a Esther Zuno de Echeverr�a|Tecomán|
+28935|Cofrad�a de Morelos|Tecomán|
+28936|San Francisco|Tecomán|
+28936|Ladislao Moreno|Tecomán|
+28937|Boca de Pascuales|Tecomán|
+28937|El Real|Tecomán|
+28938|Tecuanillo|Tecomán|
+28940|Callejones|Tecomán|
+28944|El Saucito|Tecomán|
+28944|La Primavera|Tecomán|
+28945|Chanchopa|Tecomán|
+28947|San Miguel del Ojo de Agua|Tecomán|
+28950|Juluapan|Villa de Álvarez|
+28950|Los Picachos|Villa de Álvarez|
+28955|Agua Dulce|Villa de Álvarez|
+28958|El Mixcuate|Villa de Álvarez|
+28959|Pueblo Nuevo|Villa de Álvarez|
+28960|El Carrizal|Villa de Álvarez|
+28963|Pastores|Villa de Álvarez|
+28964|Residencial Campestre Buenos Aires|Villa de Álvarez|
+28965|Las Joyitas|Villa de Álvarez|
+28965|El Chivato (Providencia)|Villa de Álvarez|
+28965|La Montrica|Villa de Álvarez|
+28968|El Nuevo Naranjal|Villa de Álvarez|
+28968|El Naranjal|Villa de Álvarez|
+28970|Villa de Álvarez Centro|Villa de Álvarez|Ciudad de Villa de Álvarez
+28970|Villas del Sol|Villa de Álvarez|Ciudad de Villa de Álvarez
+28973|Floresta|Villa de Álvarez|Ciudad de Villa de Álvarez
+28973|Manuel M. Di�guez|Villa de Álvarez|Ciudad de Villa de Álvarez
+28973|Real los Arcos|Villa de Álvarez|Ciudad de Villa de Álvarez
+28973|Santa Teresa|Villa de Álvarez|Ciudad de Villa de Álvarez
+28973|Villas del R�o|Villa de Álvarez|Ciudad de Villa de Álvarez
+28973|Villas Adriana|Villa de Álvarez|Ciudad de Villa de Álvarez
+28973|Villas de Mayo|Villa de Álvarez|Ciudad de Villa de Álvarez
+28973|Santa Cristina|Villa de Álvarez|Ciudad de Villa de Álvarez
+28973|Privada Villa San Agust�n|Villa de Álvarez|Ciudad de Villa de Álvarez
+28973|Rancho Santo|Villa de Álvarez|Ciudad de Villa de Álvarez
+28974|Las Palomas Residencial|Villa de Álvarez|Ciudad de Villa de Álvarez
+28974|San Isidro|Villa de Álvarez|Ciudad de Villa de Álvarez
+28974|Villas Coliman|Villa de Álvarez|Ciudad de Villa de Álvarez
+28975|L�pez Mateos|Villa de Álvarez|Ciudad de Villa de Álvarez
+28975|Santa Martha|Villa de Álvarez|Ciudad de Villa de Álvarez
+28975|Morelos|Villa de Álvarez|Ciudad de Villa de Álvarez
+28975|Villa Carlo|Villa de Álvarez|Ciudad de Villa de Álvarez
+28975|La Frontera|Villa de Álvarez|Ciudad de Villa de Álvarez
+28975|La Cajita del Agua|Villa de Álvarez|Ciudad de Villa de Álvarez
+28975|Privada Villas del Palmar|Villa de Álvarez|Ciudad de Villa de Álvarez
+28976|Liberaci�n|Villa de Álvarez|Ciudad de Villa de Álvarez
+28976|Villas del Centro|Villa de Álvarez|Ciudad de Villa de Álvarez
+28976|Francisco Hern�ndez|Villa de Álvarez|Ciudad de Villa de Álvarez
+28976|Rosario Ibarra de Piedra|Villa de Álvarez|Ciudad de Villa de Álvarez
+28977|Las Parotas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Residencial Bosque Real|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Real de Can�|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Colinas del Real|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Arboledas del Carmen|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Azaleas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Colinas del Carmen|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|FOVISSSTE|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Golondrinas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Jardines de Bugambilias|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Primaveras|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Rinconada de La Hacienda|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Senderos del Carmen|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Real Hacienda|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Real Santa Fe|Villa de Álvarez|Ciudad de Villa de Álvarez
+28978|Hacienda del Carmen|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Colinas de las Lagunas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Alfredo V. Bonfil|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Las �guilas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Lindavista|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Lomas de las Flores|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Loma Hermosa|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Lomas de La Higuera|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Los Almendros|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Solidaridad|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Villa Izcalli Caxitl�n|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Villas de Bugambilias|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Real Bugambilias|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Carlos de La Madrid|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Lomas Altas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Villas del Ca�averal|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|El �ngel|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Cruz de Comala|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Lomas de La Villa|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Vista Bugambilias|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Bugambilias|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Las Colinas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Las Lagunas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Lomas de La Herradura|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Residencial Colinas del Rey|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Salom�n Preciado|Villa de Álvarez|Ciudad de Villa de Álvarez
+28979|Colinas del Sol|Villa de Álvarez|Ciudad de Villa de Álvarez
+28980|La Gloria|Villa de Álvarez|Ciudad de Villa de Álvarez
+28982|Villas San Jos� Segunda Secci�n|Villa de Álvarez|Ciudad de Villa de Álvarez
+28982|Villas de Alameda|Villa de Álvarez|Ciudad de Villa de Álvarez
+28982|La Joya|Villa de Álvarez|Ciudad de Villa de Álvarez
+28982|El Cortijo|Villa de Álvarez|Ciudad de Villa de Álvarez
+28982|Santa Fe|Villa de Álvarez|Ciudad de Villa de Álvarez
+28982|Los Olivos|Villa de Álvarez|Ciudad de Villa de Álvarez
+28982|Jacarandas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28982|Hacienda El Nogal|Villa de Álvarez|Ciudad de Villa de Álvarez
+28982|Hacienda del Cortijo|Villa de Álvarez|Ciudad de Villa de Álvarez
+28982|Las Rosas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Valle del Sol|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Puerta Higueras|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Las Presas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Rinconada del Centenario|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Jardines del Centenario|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Alfonso Rol�n Michel|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Tabachines|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Senderos de Rancho Blanco|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Villa Flores|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Villas Rancho Blanco|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|El Haya|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Puerta de Rol�n|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Residencial Tulipanes|Villa de Álvarez|Ciudad de Villa de Álvarez
+28983|Villa Flores II|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Patria Residencial|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Palo Alto|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Villafuentes|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Punta Diamante Residencial|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Residencial Los Robles|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Vista Volcanes|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|La Fortuna|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Real del Seis|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|La Esperanza|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Real del Siete|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Benito Ju�rez|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Azteca|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|El Centenario|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Juan Jos� R�os|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Loma Bonita|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Lomas del Centenario|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Manuel Álvarez|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Ram�n Serrano|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Real Centenario|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Villas de San Jos�|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Jardines de La Villa|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Puerta de Hierro|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Los Tri�ngulos|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Puerta del Centenario|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Centenario II|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|La Reserva|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Buenavista|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Verde Valle|Villa de Álvarez|Ciudad de Villa de Álvarez
+28984|Higueras del Espinal|Villa de Álvarez|Ciudad de Villa de Álvarez
+28985|Del Valle|Villa de Álvarez|Ciudad de Villa de Álvarez
+28985|Villa de Oro|Villa de Álvarez|Ciudad de Villa de Álvarez
+28985|San Miguel|Villa de Álvarez|Ciudad de Villa de Álvarez
+28986|Residencial Santa Sof�a|Villa de Álvarez|Ciudad de Villa de Álvarez
+28986|Emiliano Zapata|Villa de Álvarez|Ciudad de Villa de Álvarez
+28986|Villas Diamante|Villa de Álvarez|Ciudad de Villa de Álvarez
+28987|Alta Villa|Villa de Álvarez|Ciudad de Villa de Álvarez
+28987|La Haciendita|Villa de Álvarez|Ciudad de Villa de Álvarez
+28987|San Carlos|Villa de Álvarez|Ciudad de Villa de Álvarez
+28987|Villas Providencia|Villa de Álvarez|Ciudad de Villa de Álvarez
+28988|Real de San Jorge|Villa de Álvarez|Ciudad de Villa de Álvarez
+28988|Campestre|Villa de Álvarez|Ciudad de Villa de Álvarez
+28988|El Llano|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Montellano|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Ciudad Natura|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Montellano II|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Acueducto Residencial|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Micro Parque Industrial|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Bur�cratas del Estado|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Las Tunas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Leandro Valle|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Prados de La Villa|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Villa de Alba|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Jardines del Llano|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Campestre Bugambilias|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|Real de Minas|Villa de Álvarez|Ciudad de Villa de Álvarez
+28989|La Comarca|Villa de Álvarez||Ciudad de Villa de Álvarez

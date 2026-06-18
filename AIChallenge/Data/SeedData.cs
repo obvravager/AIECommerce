@@ -1,3 +1,5 @@
+using System.IO;
+using System.Text;
 using AIChallenge.Models;
 
 namespace AIChallenge.Data;
@@ -80,6 +82,29 @@ public static class SeedData
 
     private static List<Address> CreateAddressCatalog()
     {
+        string dataFile = Path.Combine(AppContext.BaseDirectory, "Data", "address-catalog.txt");
+        if (File.Exists(dataFile))
+        {
+            try
+            {
+                return File.ReadLines(dataFile, Encoding.UTF8)
+                    .Where(line => !string.IsNullOrWhiteSpace(line))
+                    .Select(line => line.Split('|'))
+                    .Where(parts => parts.Length == 4)
+                    .Select(parts => new Address(
+                        string.Empty,
+                        parts[1].Trim(),
+                        parts[0].Trim(),
+                        parts[2].Trim(),
+                        parts[3].Trim()))
+                    .ToList();
+            }
+            catch
+            {
+                // Fall back to built-in sample data if the catalog file cannot be loaded.
+            }
+        }
+
         return
         [
             new Address(string.Empty, "Hipódromo", "06100", "Cuauhtémoc", "Ciudad de México"),

@@ -48,6 +48,15 @@ app.MapGet("/api-info", () => Results.Ok(new
     timestamp = DateTimeOffset.UtcNow
 }));
 
+await EnsureDatabaseSeededAsync(app);
+
 app.Run();
+
+static async Task EnsureDatabaseSeededAsync(WebApplication app)
+{
+    using IServiceScope scope = app.Services.CreateScope();
+    IEcommerceRepository repository = scope.ServiceProvider.GetRequiredService<IEcommerceRepository>();
+    await repository.ReadAsync();
+}
 
 public partial class Program;
