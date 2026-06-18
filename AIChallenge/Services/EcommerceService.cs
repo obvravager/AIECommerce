@@ -5,7 +5,7 @@ namespace AIChallenge.Services;
 
 public sealed class EcommerceService : IEcommerceService
 {
-    private const decimal MaxOrderTotal = 5000.00m;
+    private static readonly decimal MaxOrderTotal = 5000.00m;
 
     private readonly IEcommerceRepository _repository;
     private readonly IPurchaseLogger _purchaseLogger;
@@ -110,6 +110,17 @@ public sealed class EcommerceService : IEcommerceService
     {
         AppData data = await _repository.ReadAsync(cancellationToken);
         return data.Products;
+    }
+
+    public async Task<IReadOnlyList<Address>> ListAddressesByPostalCodeAsync(string postalCode, CancellationToken cancellationToken = default)
+    {
+        AppData data = await _repository.ReadAsync(cancellationToken);
+        return data.AddressCatalog
+            .Where(address => string.Equals(address.PostalCode, postalCode, StringComparison.OrdinalIgnoreCase))
+            .GroupBy(address => $"{address.Neighborhood}|{address.Municipality}|{address.State}", StringComparer.OrdinalIgnoreCase)
+            .Select(group => group.First())
+            .OrderBy(address => address.Neighborhood)
+            .ToList();
     }
 
     public async Task<ApiResult<PurchaseOrder>> CreateOrderAsync(CreateOrderRequest request, CancellationToken cancellationToken = default)
