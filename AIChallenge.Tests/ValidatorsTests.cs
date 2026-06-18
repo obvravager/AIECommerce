@@ -30,7 +30,7 @@ public sealed class ValidatorsTests
     [Fact]
     public void IsKnownAddress_ReturnsTrue_ForSupportedAddress()
     {
-        Address address = new("Calle Madero 100", "Colima Centro", "28000", "Colima", "Colima");
+        Address address = new("Calle 1", "Colima Centro", "28000", "Colima", "Colima");
 
         bool result = Validators.IsKnownAddress(address);
 
